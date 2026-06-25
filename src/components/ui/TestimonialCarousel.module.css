@@ -1,0 +1,125 @@
+.carousel {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.slide {
+  text-align: center;
+  padding: var(--space-2xl);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.quoteIcon {
+  width: 40px;
+  height: 40px;
+  color: var(--color-primary);
+  opacity: 0.3;
+  margin-bottom: var(--space-lg);
+}
+
+.quote {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--color-text);
+  font-style: italic;
+  margin-bottom: var(--space-lg);
+  max-width: 600px;
+}
+
+.rating {
+  display: flex;
+  gap: 2px;
+  color: #f4a261;
+  margin-bottom: var(--space-lg);
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--color-bg-muted);
+}
+
+.name {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-style: normal;
+  color: var(--color-primary-dark);
+}
+
+.role {
+  font-size: 0.8125rem;
+  color: var(--color-text-light);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.navBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-white);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.navBtn:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.dots {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: all var(--transition-fast);
+  padding: 0;
+}
+
+.activeDot {
+  background: var(--color-primary);
+  width: 28px;
+  border-radius: var(--radius-full);
+}
+
+@media (max-width: 768px) {
+  .slide {
+    padding: var(--space-xl);
+    min-height: 280px;
+  }
+
+  .quote {
+    font-size: 1rem;
+  }
+}

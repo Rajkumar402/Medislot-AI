@@ -1,0 +1,290 @@
+/* Hero */
+.hero {
+  position: relative;
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  margin-top: var(--nav-height);
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(2, 62, 138, 0.93) 0%, rgba(0, 119, 182, 0.88) 100%),
+    url('https://picsum.photos/seed/hero-hospital/1920/1080') center / cover;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  padding-block: var(--space-4xl);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-full);
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-accent);
+  margin-bottom: var(--space-lg);
+}
+
+.hero h1 {
+  color: var(--color-white);
+  margin-bottom: var(--space-lg);
+}
+
+.heroSubtitle {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: var(--space-2xl);
+  line-height: 1.8;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.heroActions .btnOutline {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: var(--color-white);
+}
+
+.heroActions .btnOutline:hover {
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  border-color: var(--color-white);
+}
+
+/* Hero stats overlap */
+.heroStats {
+  margin-top: -60px;
+  position: relative;
+  z-index: 2;
+  padding-bottom: var(--space-2xl);
+}
+
+/* About */
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.aboutText {
+  margin-bottom: var(--space-md);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.aboutBtn {
+  margin-top: var(--space-lg);
+}
+
+.aboutImage {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Services */
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.serviceCard {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.serviceCard:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.serviceCard img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.serviceBody {
+  padding: var(--space-lg);
+}
+
+.serviceBody h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.centerBtn {
+  text-align: center;
+}
+
+/* AI section */
+.aiSection {
+  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
+}
+
+.aiGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
+}
+
+.aiCard {
+  padding: var(--space-xl);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(8px);
+  transition: transform var(--transition-base);
+}
+
+.aiCard:hover {
+  transform: translateY(-4px);
+}
+
+.aiCard svg {
+  color: var(--color-accent);
+  margin-bottom: var(--space-md);
+}
+
+.aiCard h3 {
+  color: var(--color-white);
+  margin-bottom: var(--space-sm);
+  font-size: 1.125rem;
+}
+
+.aiCard p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9375rem;
+}
+
+/* How it works */
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+}
+
+.stepCard {
+  text-align: center;
+  padding: var(--space-xl);
+  position: relative;
+}
+
+.stepNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.125rem;
+  margin-bottom: var(--space-md);
+}
+
+.stepCard h3 {
+  margin-bottom: var(--space-sm);
+  font-size: 1.0625rem;
+}
+
+/* Why choose us */
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.whyCard {
+  padding: var(--space-xl);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base);
+}
+
+.whyCard:hover {
+  transform: translateY(-4px);
+}
+
+.whyIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  margin-bottom: var(--space-md);
+}
+
+.whyCard h3 {
+  margin-bottom: var(--space-sm);
+  font-size: 1.0625rem;
+}
+
+/* Newsletter */
+.newsletter {
+  background: var(--color-bg-muted);
+}
+
+.newsletterInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2xl);
+  padding: var(--space-2xl);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.newsletterInner h2 {
+  margin-bottom: var(--space-sm);
+}
+
+@media (max-width: 1024px) {
+  .aboutGrid,
+  .aiGrid,
+  .whyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .servicesGrid,
+  .stepsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .servicesGrid,
+  .stepsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletterInner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
